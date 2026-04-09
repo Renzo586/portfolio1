@@ -1,0 +1,23 @@
+.h1 {
+    text-align: center;
+    font-size: 30px;
+    color:rgba(0, 0, 0, 0.86)
+}
+
+.img {
+    width: 400x;
+    height: 300px;
+    margin: auto;
+    padding: 20px;
+
+}
+.contenedor {
+    text-align: center;
+    list-style-position: inside;
+    color:rgb(209, 51, 40);
+
+}
+.p {
+    text-align: center;
+    color: rgba(172, 26, 26, 0.77)
+}
